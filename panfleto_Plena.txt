@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plena Informática e Personalizados</title>
+    <style>
+        :root {
+            --orange-primary: #FF8C00;
+            --orange-secondary: #FFA500;
+            --orange-light: #FFDAB9;
+            --orange-dark: #FF4500;
+            --white: #FFFFFF;
+            --black: #333333;
+            --gray-light: #F5F5F5;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--gray-light);
+            color: var(--black);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, var(--orange-primary), var(--orange-dark));
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header:before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 60%);
+            transform: rotate(30deg);
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .history-section {
+            background-color: var(--white);
+            padding: 30px;
+            position: relative;
+        }
+        
+        .history-section:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--orange-primary), var(--orange-dark));
+            border-radius: 8px 0 0 8px;
+        }
+        
+        .history-title {
+            color: var(--orange-primary);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            border-bottom: 2px solid var(--orange-light);
+            padding-bottom: 10px;
+        }
+        
+        .history-content {
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+        
+        .history-content p {
+            margin-bottom: 15px;
+        }
+        
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 30px;
+            background-color: var(--gray-light);
+        }
+        
+        .section {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+        
+        .section-title {
+            color: var(--orange-primary);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--orange-light);
+            padding-bottom: 10px;
+        }
+        
+        .section h3 {
+            color: var(--orange-dark);
+            margin: 15px 0 10px;
+        }
+        
+        .benefits-list {
+            list-style-type: none;
+        }
+        
+        .benefits-list li {
+            margin-bottom: 12px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--orange-primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .techniques {
+            background: linear-gradient(to right, var(--orange-light), var(--white));
+        }
+        
+        .applications {
+            background: linear-gradient(to left, var(--orange-light), var(--white));
+        }
+        
+        .cta-section {
+            text-align: center;
+            padding: 40px 30px;
+            background-color: var(--orange-secondary);
+            color: var(--white);
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 16px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        }
+        
+        .qr-code {
+            width: 160px;
+            height: 160px;
+            margin: 25px auto;
+            background-color: var(--white);
+            padding: 12px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-info {
+            margin-top: 15px;
+            font-size: 1.1rem;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, var(--orange-dark), var(--orange-primary));
+            color: var(--white);
+            text-align: center;
+            padding: 25px;
+            font-size: 1rem;
+        }
+        
+        .bible-verse {
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo {
+                font-size: 1.8rem;
+            }
+            
+            .tagline {
+                font-size: 1.1rem;
+            }
+            
+            .history-content {
+                font-size: 1rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Plena Informática e Personalizados</div>
+            <p class="tagline">Transformamos suas ideias em produtos únicos e memoráveis</p>
+        </header>
+        
+        <div class="history-section">
+            <h2 class="history-title">Nossa História</h2>
+            <div class="history-content">
+                <p>Com mais de 15 anos de experiência, a Plena Informática e Personalizados se consolidou como referência em serviços digitais e personalizados. Oferecemos soluções como currículos, contratos, declarações, imposto de renda, serviços para MEI e muito mais.</p>
+                <p>Nosso setor de personalizados nasceu da paixão por transformar ideias em produtos únicos, e hoje atendemos clientes de todos os perfis com excelência e criatividade.</p>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="section techniques">
+                <h2 class="section-title">Técnicas de Personalização</h2>
+                <h3>Sublimação</h3>
+                <ul class="benefits-list">
+                    <li>Estampas vibrantes e duráveis</li>
+                    <li>Ideal para produtos claros e polyester</li>
+                    <li>Permite designs complexos e fotográficos</li>
+                    <li>Acabamento de alta qualidade</li>
+                </ul>
+                
+                <h3>DTF (Direct to Film)</h3>
+                <ul class="benefits-list">
+                    <li>Aplicação em tecidos coloridos e escuros</li>
+                    <li>Alta resistência à lavagem</li>
+                    <li>Textura suave e flexível</li>
+                    <li>Excelente definição de detalhes</li>
+                </ul>
+                
+                <h3>DTF UV</h3>
+                <ul class="benefits-list">
+                    <li>Resistência superior aos raios UV</li>
+                    <li>Ideal para produtos de exterior</li>
+                    <li>Cores que não desbotam com o tempo</li>
+                    <li>Maior durabilidade em condições climáticas adversas</li>
+                </ul>
+            </div>
+            
+            <div class="section applications">
+                <h2 class="section-title">Aplicações</h2>
+                <h3>Uniformes Escolares e Empresariais</h3>
+                <ul class="benefits-list">
+                    <li>Reforce a identidade visual da sua instituição</li>
+                    <li>Uniformes de alta qualidade e durabilidade</li>
+                    <li>Personalização com logos e nomes</li>
+                    <li>Promova senso de pertencimento e profissionalismo</li>
+                </ul>
+                
+                <h3>Presentes Personalizados</h3>
+                <ul class="benefits-list">
+                    <li>Crie lembranças únicas para datas especiais</li>
+                    <li>Presentes emocionantes e memoráveis</li>
+                    <li>Ampla variedade de produtos personalizáveis</li>
+                    <li>Agregue valor emocional aos presentes</li>
+                </ul>
+                
+                <h3>Criação de Marca de Roupas</h3>
+                <ul class="benefits-list">
+                    <li>Desenvolva sua própria linha de roupas</li>
+                    <li>Estampas exclusivas e de alta qualidade</li>
+                    <li>Baixo custo inicial para pequenas produções</li>
+                    <li>Posicione sua marca com produtos premium</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h2>Pronto para personalizar?</h2>
+            <p>Entre em contato conosco e solicite um orçamento!</p>
+            
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://wa.me/551292191018" alt="QR Code para WhatsApp">
+            </div>
+            
+            <p class="contact-info">Escaneie o QR Code ou clique no botão abaixo</p>
+            <a href="https://wa.me/551292191018" class="whatsapp-btn">Fale conosco no WhatsApp</a>
+        </div>
+        
+        <footer>
+            <div class="bible-verse">"Tudo posso naquele que me fortalece." Fl. 4,13</div>
+            <div class="copyright">© 2025 Plena Informática e Personalizados - Todos os direitos reservados</div>
+        </footer>
+    </div>
+</body>
+</html>
