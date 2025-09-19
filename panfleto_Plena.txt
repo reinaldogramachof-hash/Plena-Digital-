@@ -271,7 +271,7 @@
             <h2 class="history-title">Nossa História</h2>
             <div class="history-content">
                 <p>Com mais de 15 anos de experiência, a Plena Informática e Personalizados se consolidou como referência em serviços digitais e personalizados. Oferecemos soluções como currículos, contratos, declarações, imposto de renda, serviços para MEI e muito mais.</p>
-                <p>Nosso setor de personalizados nasceu da paixão por transformar ideias em produtos únicos, e hoje atendemos clientes de todos os perfis com excelência e criatividade.</p>
+                <p>Nosso setor de personalizados nasceu da paixão por transformar ideias em produtos únicos, e hoje atendemos clientes de todos os perfis com excelência e criatividade entregando resultados incríveis e trabalhos confiáveis</p>
             </div>
         </div>
         
@@ -284,6 +284,7 @@
                     <li>Ideal para produtos claros e polyester</li>
                     <li>Permite designs complexos e fotográficos</li>
                     <li>Acabamento de alta qualidade</li>
+                    <li>Consulte a variedade de materiais disponíveis</li>
                 </ul>
                 
                 <h3>DTF (Direct to Film)</h3>
@@ -300,6 +301,7 @@
                     <li>Ideal para produtos de exterior</li>
                     <li>Cores que não desbotam com o tempo</li>
                     <li>Maior durabilidade em condições climáticas adversas</li>
+                    <li>Consulte a variedade de materiais disponíveis<li>
                 </ul>
             </div>
             
